@@ -84,7 +84,7 @@ customers by total spend instead:
 - The data shows that late delivery goes together with lower ratings and
   lower repeat buying. It does not prove that lateness is the only cause.
 - Customers with a recent first order had little time to come back.
-- Revenue excludes shipping costs, and about 1.4% of delivered orders
+- Revenue excludes shipping costs, and about 0.7% of delivered orders
   have no review score.
 
 ## Project Files
